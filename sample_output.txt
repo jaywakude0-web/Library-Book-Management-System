@@ -1,0 +1,34 @@
+LIBRARY BOOK SEARCH AND BORROWING SYSTEM — SAMPLE OUTPUT
+
+Choice: 3
+Enter book ID to search: BK102
+
+Book found!
+ID: BK102
+Title: The Lost Key
+Author: M. Shah
+Category: Fiction
+Status: Available
+
+Choice: 7
+
+--- BOOK TITLES LINKED LIST ---
+Python Basics -> The Lost Key -> World History -> End
+
+Choice: 8
+
+--- BOOK CATEGORIES ---
+Library
+  Science
+    - Python Basics
+  Fiction
+    - The Lost Key
+  History
+    - World History
+
+Choice: 9
+Total books: 10000
+Search result: Book 9999
+
+Choice: 10
+Thank you for using Library System!
